@@ -1,3 +1,14 @@
 spring:
   application:
     name: cv-ai-backend
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.2-vision
+          temperature: 0.2
+      connection-timeout: 300s
+      read-timeout: 300s
+server:
+  port: 8090
