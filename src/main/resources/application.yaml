@@ -6,7 +6,7 @@ spring:
       base-url: http://localhost:11434
       chat:
         options:
-          model: llama3.2-vision
+          model: qwen2.5vl:7b
           temperature: 0.2
       connection-timeout: 300s
       read-timeout: 300s
